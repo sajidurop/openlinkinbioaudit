@@ -1,0 +1,17 @@
+{
+  "name": "openlinkinbioaudit",
+  "version": "1.0.0",
+  "description": "OpenLinkInBioAudit: Audit your link-in-bio clicks and conversion. In simple words: it shows whether your bio link earns clicks or wastes your best traffic. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "link in bio audit",
+    "instagram link clicks",
+    "bio link checker"
+  ]
+}
